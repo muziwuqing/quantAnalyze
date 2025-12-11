@@ -488,6 +488,16 @@ class RiskManager:
             recommendations.append("建议降低总仓位比例，当前仓位过高")
         
         return recommendations
+    
+    def initialize(self):
+        """初始化风险管理器"""
+        logger.info("风险管理器初始化中...")
+        
+        # 启动风险监控
+        import asyncio
+        asyncio.create_task(self.start_monitoring())
+        
+        logger.info("风险管理器初始化完成")
 
 
 # 全局风险管理器实例

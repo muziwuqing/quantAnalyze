@@ -332,6 +332,27 @@ class StrategyManager:
         except Exception as e:
             logger.error(f"策略配置导入失败: {e}")
             return False
+    
+    def initialize(self):
+        """初始化策略管理器"""
+        logger.info("策略管理器初始化中...")
+        
+        # 初始化决策引擎
+        default_decision_config = {
+            "mode": "balanced",
+            "decision_criteria": {
+                "min_confidence": 0.6,
+                "max_risk_level": "high"
+            },
+            "signal_composer": {
+                "combination_method": "weighted_average",
+                "confidence_threshold": 0.6,
+                "contradiction_handling": "priority"
+            }
+        }
+        self.initialize_decision_engine(default_decision_config)
+        
+        logger.info("策略管理器初始化完成")
 
 
 # 全局策略管理器实例

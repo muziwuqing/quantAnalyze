@@ -1,0 +1,136 @@
+2025-12-11 18:20:24 | INFO     | __main__:main:103 - ==================================================
+2025-12-11 18:20:24 | INFO     | __main__:main:104 - 股票自动交易系统启动中...
+2025-12-11 18:20:24 | INFO     | __main__:main:105 - ==================================================
+2025-12-11 18:20:24 | INFO     | __main__:main:123 - 系统配置:
+2025-12-11 18:20:24 | INFO     | __main__:main:125 -   database: {'host': 'localhost', 'port': 5432, 'database': 'quant_trading'}
+2025-12-11 18:20:24 | INFO     | __main__:main:125 -   redis: {'host': 'localhost', 'port': 6379, 'database': 0}
+2025-12-11 18:20:24 | INFO     | __main__:main:125 -   data_source: {'primary_source': 'tushare', 'cache_enabled': True}
+2025-12-11 18:20:24 | INFO     | __main__:main:125 -   trading: {'enabled': False, 'paper_trading': True, 'decision_mode': 'balanced'}
+2025-12-11 18:20:24 | INFO     | __main__:main:125 -   risk: {'max_portfolio_risk': 0.02, 'max_position_risk': 0.01}
+2025-12-11 18:20:24 | INFO     | __main__:main:125 -   monitoring: {'enabled': True, 'log_level': 'INFO'}
+2025-12-11 18:20:24 | WARNING  | data.tushare_provider:__init__:20 - Tushare token not provided
+2025-12-11 18:20:24 | INFO     | data.data_manager:_initialize_providers:37 - Tushare提供者初始化成功
+2025-12-11 18:20:24 | INFO     | data.data_manager:_initialize_providers:43 - BaoStock提供者初始化成功
+2025-12-11 18:20:24 | INFO     | data.data_manager:_initialize_providers:49 - Yahoo Finance提供者初始化成功
+2025-12-11 18:20:24 | INFO     | indicators.manager:_register_default_indicators:46 - 技术指标注册完成
+2025-12-11 18:20:24 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ma_cross_10_30
+2025-12-11 18:20:24 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ema_cross_12_26
+2025-12-11 18:20:24 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: rsi_14
+2025-12-11 18:20:24 | INFO     | risk.manager:__init__:37 - 风险管理器初始化完成
+2025-12-11 18:20:24 | INFO     | __main__:start_background_tasks:76 - 初始化数据管理器...
+2025-12-11 18:20:24 | ERROR    | __main__:main:136 - 系统启动失败: 'DataManager' object has no attribute 'initialize'
+2025-12-11 18:20:24 | INFO     | __main__:main:139 - 系统已关闭
+2025-12-11 18:20:24 | ERROR    | __main__:<module>:192 - 程序运行失败: 'DataManager' object has no attribute 'initialize'
+2025-12-11 18:21:11 | INFO     | __main__:main:103 - ==================================================
+2025-12-11 18:21:11 | INFO     | __main__:main:104 - 股票自动交易系统启动中...
+2025-12-11 18:21:11 | INFO     | __main__:main:105 - ==================================================
+2025-12-11 18:21:11 | INFO     | __main__:main:123 - 系统配置:
+2025-12-11 18:21:11 | INFO     | __main__:main:125 -   database: {'host': 'localhost', 'port': 5432, 'database': 'quant_trading'}
+2025-12-11 18:21:11 | INFO     | __main__:main:125 -   redis: {'host': 'localhost', 'port': 6379, 'database': 0}
+2025-12-11 18:21:11 | INFO     | __main__:main:125 -   data_source: {'primary_source': 'tushare', 'cache_enabled': True}
+2025-12-11 18:21:11 | INFO     | __main__:main:125 -   trading: {'enabled': False, 'paper_trading': True, 'decision_mode': 'balanced'}
+2025-12-11 18:21:11 | INFO     | __main__:main:125 -   risk: {'max_portfolio_risk': 0.02, 'max_position_risk': 0.01}
+2025-12-11 18:21:11 | INFO     | __main__:main:125 -   monitoring: {'enabled': True, 'log_level': 'INFO'}
+2025-12-11 18:21:12 | WARNING  | data.tushare_provider:__init__:20 - Tushare token not provided
+2025-12-11 18:21:12 | INFO     | data.data_manager:_initialize_providers:37 - Tushare提供者初始化成功
+2025-12-11 18:21:12 | INFO     | data.data_manager:_initialize_providers:43 - BaoStock提供者初始化成功
+2025-12-11 18:21:12 | INFO     | data.data_manager:_initialize_providers:49 - Yahoo Finance提供者初始化成功
+2025-12-11 18:21:12 | INFO     | indicators.manager:_register_default_indicators:46 - 技术指标注册完成
+2025-12-11 18:21:12 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ma_cross_10_30
+2025-12-11 18:21:12 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ema_cross_12_26
+2025-12-11 18:21:12 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: rsi_14
+2025-12-11 18:21:12 | INFO     | risk.manager:__init__:37 - 风险管理器初始化完成
+2025-12-11 18:21:12 | INFO     | __main__:start_background_tasks:76 - 初始化数据管理器...
+2025-12-11 18:21:12 | INFO     | data.data_manager:initialize:206 - 数据管理器初始化中...
+2025-12-11 18:21:12 | WARNING  | data.tushare_provider:__init__:20 - Tushare token not provided
+2025-12-11 18:21:12 | INFO     | data.data_manager:_initialize_providers:37 - Tushare提供者初始化成功
+2025-12-11 18:21:12 | INFO     | data.data_manager:_initialize_providers:43 - BaoStock提供者初始化成功
+2025-12-11 18:21:12 | INFO     | data.data_manager:_initialize_providers:49 - Yahoo Finance提供者初始化成功
+2025-12-11 18:21:12 | INFO     | data.data_manager:initialize:209 - 数据管理器初始化完成
+2025-12-11 18:21:12 | INFO     | __main__:start_background_tasks:79 - 初始化策略管理器...
+2025-12-11 18:21:12 | ERROR    | __main__:main:136 - 系统启动失败: 'StrategyManager' object has no attribute 'initialize'
+2025-12-11 18:21:12 | INFO     | __main__:main:139 - 系统已关闭
+2025-12-11 18:21:12 | ERROR    | __main__:<module>:192 - 程序运行失败: 'StrategyManager' object has no attribute 'initialize'
+2025-12-11 18:23:01 | INFO     | __main__:main:103 - ==================================================
+2025-12-11 18:23:01 | INFO     | __main__:main:104 - 股票自动交易系统启动中...
+2025-12-11 18:23:01 | INFO     | __main__:main:105 - ==================================================
+2025-12-11 18:23:01 | INFO     | __main__:main:123 - 系统配置:
+2025-12-11 18:23:01 | INFO     | __main__:main:125 -   database: {'host': 'localhost', 'port': 5432, 'database': 'quant_trading'}
+2025-12-11 18:23:01 | INFO     | __main__:main:125 -   redis: {'host': 'localhost', 'port': 6379, 'database': 0}
+2025-12-11 18:23:01 | INFO     | __main__:main:125 -   data_source: {'primary_source': 'tushare', 'cache_enabled': True}
+2025-12-11 18:23:01 | INFO     | __main__:main:125 -   trading: {'enabled': False, 'paper_trading': True, 'decision_mode': 'balanced'}
+2025-12-11 18:23:01 | INFO     | __main__:main:125 -   risk: {'max_portfolio_risk': 0.02, 'max_position_risk': 0.01}
+2025-12-11 18:23:01 | INFO     | __main__:main:125 -   monitoring: {'enabled': True, 'log_level': 'INFO'}
+2025-12-11 18:23:02 | WARNING  | data.tushare_provider:__init__:20 - Tushare token not provided
+2025-12-11 18:23:02 | INFO     | data.data_manager:_initialize_providers:37 - Tushare提供者初始化成功
+2025-12-11 18:23:02 | INFO     | data.data_manager:_initialize_providers:43 - BaoStock提供者初始化成功
+2025-12-11 18:23:02 | INFO     | data.data_manager:_initialize_providers:49 - Yahoo Finance提供者初始化成功
+2025-12-11 18:23:02 | INFO     | indicators.manager:_register_default_indicators:46 - 技术指标注册完成
+2025-12-11 18:23:02 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ma_cross_10_30
+2025-12-11 18:23:02 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ema_cross_12_26
+2025-12-11 18:23:02 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: rsi_14
+2025-12-11 18:23:02 | INFO     | risk.manager:__init__:37 - 风险管理器初始化完成
+2025-12-11 18:23:02 | INFO     | __main__:start_background_tasks:76 - 初始化数据管理器...
+2025-12-11 18:23:02 | INFO     | data.data_manager:initialize:206 - 数据管理器初始化中...
+2025-12-11 18:23:02 | WARNING  | data.tushare_provider:__init__:20 - Tushare token not provided
+2025-12-11 18:23:02 | INFO     | data.data_manager:_initialize_providers:37 - Tushare提供者初始化成功
+2025-12-11 18:23:02 | INFO     | data.data_manager:_initialize_providers:43 - BaoStock提供者初始化成功
+2025-12-11 18:23:02 | INFO     | data.data_manager:_initialize_providers:49 - Yahoo Finance提供者初始化成功
+2025-12-11 18:23:02 | INFO     | data.data_manager:initialize:209 - 数据管理器初始化完成
+2025-12-11 18:23:02 | INFO     | __main__:start_background_tasks:79 - 初始化策略管理器...
+2025-12-11 18:23:02 | INFO     | strategies.manager:initialize:338 - 策略管理器初始化中...
+2025-12-11 18:23:02 | INFO     | strategies.decision_engine:register_strategy:84 - 策略已注册: MA_Cross_10_30
+2025-12-11 18:23:02 | INFO     | strategies.decision_engine:register_strategy:84 - 策略已注册: EMA_Cross_12_26
+2025-12-11 18:23:02 | INFO     | strategies.decision_engine:register_strategy:84 - 策略已注册: RSI_14
+2025-12-11 18:23:02 | INFO     | strategies.manager:initialize_decision_engine:102 - 决策引擎已初始化
+2025-12-11 18:23:02 | INFO     | strategies.manager:initialize:355 - 策略管理器初始化完成
+2025-12-11 18:23:02 | INFO     | __main__:start_background_tasks:82 - 初始化风险管理器...
+2025-12-11 18:23:02 | ERROR    | __main__:main:136 - 系统启动失败: 'RiskManager' object has no attribute 'initialize'
+2025-12-11 18:23:02 | INFO     | __main__:main:139 - 系统已关闭
+2025-12-11 18:23:02 | ERROR    | __main__:<module>:192 - 程序运行失败: 'RiskManager' object has no attribute 'initialize'
+2025-12-11 18:24:07 | INFO     | __main__:main:103 - ==================================================
+2025-12-11 18:24:07 | INFO     | __main__:main:104 - 股票自动交易系统启动中...
+2025-12-11 18:24:07 | INFO     | __main__:main:105 - ==================================================
+2025-12-11 18:24:07 | INFO     | __main__:main:123 - 系统配置:
+2025-12-11 18:24:07 | INFO     | __main__:main:125 -   database: {'host': 'localhost', 'port': 5432, 'database': 'quant_trading'}
+2025-12-11 18:24:07 | INFO     | __main__:main:125 -   redis: {'host': 'localhost', 'port': 6379, 'database': 0}
+2025-12-11 18:24:07 | INFO     | __main__:main:125 -   data_source: {'primary_source': 'tushare', 'cache_enabled': True}
+2025-12-11 18:24:07 | INFO     | __main__:main:125 -   trading: {'enabled': False, 'paper_trading': True, 'decision_mode': 'balanced'}
+2025-12-11 18:24:07 | INFO     | __main__:main:125 -   risk: {'max_portfolio_risk': 0.02, 'max_position_risk': 0.01}
+2025-12-11 18:24:07 | INFO     | __main__:main:125 -   monitoring: {'enabled': True, 'log_level': 'INFO'}
+2025-12-11 18:24:07 | WARNING  | data.tushare_provider:__init__:20 - Tushare token not provided
+2025-12-11 18:24:07 | INFO     | data.data_manager:_initialize_providers:37 - Tushare提供者初始化成功
+2025-12-11 18:24:07 | INFO     | data.data_manager:_initialize_providers:43 - BaoStock提供者初始化成功
+2025-12-11 18:24:07 | INFO     | data.data_manager:_initialize_providers:49 - Yahoo Finance提供者初始化成功
+2025-12-11 18:24:07 | INFO     | indicators.manager:_register_default_indicators:46 - 技术指标注册完成
+2025-12-11 18:24:07 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ma_cross_10_30
+2025-12-11 18:24:07 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: ema_cross_12_26
+2025-12-11 18:24:07 | INFO     | strategies.manager:_initialize_default_strategies:81 - 默认策略已初始化: rsi_14
+2025-12-11 18:24:07 | INFO     | risk.manager:__init__:37 - 风险管理器初始化完成
+2025-12-11 18:24:07 | INFO     | __main__:start_background_tasks:76 - 初始化数据管理器...
+2025-12-11 18:24:07 | INFO     | data.data_manager:initialize:206 - 数据管理器初始化中...
+2025-12-11 18:24:07 | WARNING  | data.tushare_provider:__init__:20 - Tushare token not provided
+2025-12-11 18:24:07 | INFO     | data.data_manager:_initialize_providers:37 - Tushare提供者初始化成功
+2025-12-11 18:24:07 | INFO     | data.data_manager:_initialize_providers:43 - BaoStock提供者初始化成功
+2025-12-11 18:24:07 | INFO     | data.data_manager:_initialize_providers:49 - Yahoo Finance提供者初始化成功
+2025-12-11 18:24:07 | INFO     | data.data_manager:initialize:209 - 数据管理器初始化完成
+2025-12-11 18:24:07 | INFO     | __main__:start_background_tasks:79 - 初始化策略管理器...
+2025-12-11 18:24:07 | INFO     | strategies.manager:initialize:338 - 策略管理器初始化中...
+2025-12-11 18:24:07 | INFO     | strategies.decision_engine:register_strategy:84 - 策略已注册: MA_Cross_10_30
+2025-12-11 18:24:07 | INFO     | strategies.decision_engine:register_strategy:84 - 策略已注册: EMA_Cross_12_26
+2025-12-11 18:24:07 | INFO     | strategies.decision_engine:register_strategy:84 - 策略已注册: RSI_14
+2025-12-11 18:24:07 | INFO     | strategies.manager:initialize_decision_engine:102 - 决策引擎已初始化
+2025-12-11 18:24:07 | INFO     | strategies.manager:initialize:355 - 策略管理器初始化完成
+2025-12-11 18:24:07 | INFO     | __main__:start_background_tasks:82 - 初始化风险管理器...
+2025-12-11 18:24:07 | INFO     | risk.manager:initialize:494 - 风险管理器初始化中...
+2025-12-11 18:24:07 | INFO     | risk.manager:initialize:500 - 风险管理器初始化完成
+2025-12-11 18:24:07 | INFO     | __main__:start_background_tasks:85 - 后台任务初始化完成
+2025-12-11 18:24:07 | INFO     | __main__:start_api_server:55 - 启动API服务器: http://0.0.0.0:8000
+2025-12-11 18:24:07 | INFO     | __main__:start_api_server:56 - API文档: http://0.0.0.0:8000/docs
+2025-12-11 18:24:07 | INFO     | risk.monitor:start_monitoring:126 - 风险监控已启动
+2025-12-11 18:24:07 | INFO     | web.websocket:start:137 - 实时数据流已启动
+2025-12-11 18:24:07 | INFO     | web.api:startup_event:706 - 股票自动交易系统API已启动
+2025-12-11 18:24:45 | INFO     | web.websocket:stop:148 - 实时数据流已停止
+2025-12-11 18:24:45 | INFO     | web.api:shutdown_event:714 - 股票自动交易系统API已关闭
+2025-12-11 18:24:45 | INFO     | __main__:signal_handler:90 - 接收到停止信号，正在关闭系统...
+2025-12-11 18:24:45 | INFO     | __main__:main:139 - 系统已关闭

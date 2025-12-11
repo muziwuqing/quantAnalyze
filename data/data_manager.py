@@ -200,6 +200,13 @@ class DataManager:
                 "rate_limit": provider.get_rate_limit()
             }
         return status
+    
+    async def initialize(self):
+        """初始化数据管理器"""
+        logger.info("数据管理器初始化中...")
+        # 重新初始化提供者以确保连接正常
+        self._initialize_providers()
+        logger.info("数据管理器初始化完成")
 
 
 # 全局数据管理器实例
