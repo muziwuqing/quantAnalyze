@@ -1,0 +1,65 @@
+# 股票自动交易系统配置文件
+
+# 数据库配置
+database:
+  host: localhost
+  port: 5432
+  database: quant_trading
+  username: postgres
+  password: ""
+  pool_size: 10
+  max_overflow: 20
+  pool_timeout: 30
+  pool_recycle: 3600
+
+# Redis配置
+redis:
+  host: localhost
+  port: 6379
+  database: 0
+  password: null
+  max_connections: 20
+  socket_timeout: 5
+  socket_connect_timeout: 5
+
+# 数据源配置
+data_source:
+  primary_source: tushare
+  tushare_token: null
+  tushare_points_per_minute: 200
+  baostock_enabled: true
+  yfinance_enabled: true
+  cache_enabled: true
+  cache_ttl: 3600
+
+# 交易配置
+trading:
+  enabled: false
+  commission_rate: 0.001
+  slippage_rate: 0.001
+  default_stop_loss: 0.05
+  max_position_ratio: 0.3
+  max_daily_trades: 10
+  decision_mode: balanced
+  auto_execute: false
+  paper_trading: true
+
+# 风险配置
+risk:
+  max_portfolio_risk: 0.02
+  max_position_risk: 0.01
+  var_confidence: 0.95
+  max_drawdown_threshold: 0.15
+  position_sizing_method: fixed_fractional
+  risk_free_rate: 0.03
+  rebalance_threshold: 0.05
+
+# 监控配置
+monitoring:
+  enabled: true
+  log_level: INFO
+  log_file: logs/trading.log
+  metrics_enabled: true
+  alert_email: null
+  alert_webhook: null
+  health_check_interval: 60

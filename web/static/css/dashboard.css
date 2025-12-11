@@ -1,0 +1,295 @@
+/* 自定义样式 */
+body {
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fc;
+}
+
+/* 导航栏样式 */
+.navbar-brand {
+    font-weight: 700;
+}
+
+/* 卡片样式 */
+.card {
+    margin-bottom: 1rem;
+    border: none;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #e3e6f0;
+}
+
+/* 边框样式 */
+.border-left-primary {
+    border-left: 0.25rem solid #4e73df !important;
+}
+
+.border-left-success {
+    border-left: 0.25rem solid #1cc88a !important;
+}
+
+.border-left-info {
+    border-left: 0.25rem solid #36b9cc !important;
+}
+
+.border-left-warning {
+    border-left: 0.25rem solid #f6c23e !important;
+}
+
+/* 文本样式 */
+.text-xs {
+    font-size: 0.7rem;
+}
+
+.font-weight-bold {
+    font-weight: 700 !important;
+}
+
+.text-gray-300 {
+    color: #dddfeb !important;
+}
+
+.text-gray-500 {
+    color: #858796 !important;
+}
+
+.text-gray-800 {
+    color: #5a5c69 !important;
+}
+
+/* 图表样式 */
+.chart-area {
+    position: relative;
+    height: 20rem;
+    width: 100%;
+}
+
+.chart-pie {
+    position: relative;
+    height: 15rem;
+    width: 100%;
+}
+
+/* 表格样式 */
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #5a5c69;
+}
+
+.table td {
+    font-size: 0.85rem;
+    padding: 0.75rem;
+    vertical-align: middle;
+}
+
+/* 按钮样式 */
+.btn {
+    font-size: 0.85rem;
+    border-radius: 0.35rem;
+}
+
+.btn-sm {
+    font-size: 0.75rem;
+}
+
+/* 表单样式 */
+.form-control {
+    font-size: 0.85rem;
+    border-radius: 0.35rem;
+}
+
+.form-select {
+    font-size: 0.85rem;
+    border-radius: 0.35rem;
+}
+
+/* 输入组样式 */
+.input-group .form-control {
+    border-right: 0;
+}
+
+.input-group .btn {
+    border-left: 0;
+}
+
+/* 信号强度样式 */
+.signal-strength {
+    display: inline-block;
+    width: 60px;
+    height: 6px;
+    border-radius: 3px;
+    background-color: #e3e6f0;
+    position: relative;
+}
+
+.signal-strength-fill {
+    height: 100%;
+    border-radius: 3px;
+    background-color: #1cc88a;
+}
+
+/* 风险等级样式 */
+.risk-low {
+    color: #1cc88a;
+}
+
+.risk-medium {
+    color: #f6c23e;
+}
+
+.risk-high {
+    color: #e74a3b;
+}
+
+/* 盈亏样式 */
+.profit-positive {
+    color: #1cc88a;
+}
+
+.profit-negative {
+    color: #e74a3b;
+}
+
+/* 加载动画 */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top-color: #4e73df;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* 警报样式 */
+.alert {
+    border: none;
+    border-radius: 0.35rem;
+    font-size: 0.85rem;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .chart-area {
+        height: 15rem;
+    }
+    
+    .chart-pie {
+        height: 12rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.75rem;
+    }
+}
+
+/* 交易信号样式 */
+.signal-buy {
+    background-color: #d1f2eb;
+    color: #0e5f4e;
+}
+
+.signal-sell {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.signal-hold {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* 策略状态样式 */
+.strategy-enabled {
+    color: #1cc88a;
+}
+
+.strategy-disabled {
+    color: #e74a3b;
+}
+
+/* 进度条样式 */
+.progress {
+    height: 0.5rem;
+    border-radius: 0.35rem;
+}
+
+/* 标签样式 */
+.badge {
+    font-size: 0.7rem;
+}
+
+/* 模态框样式 */
+.modal-content {
+    border: none;
+    border-radius: 0.35rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+    border-bottom: 1px solid #e3e6f0;
+}
+
+.modal-footer {
+    border-top: 1px solid #e3e6f0;
+}
+
+/* 页面切换动画 */
+.tab-pane {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* 悬停效果 */
+.card:hover {
+    box-shadow: 0 0.25rem 2rem 0 rgba(58, 59, 69, 0.2);
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    transition: all 0.2s ease-in-out;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

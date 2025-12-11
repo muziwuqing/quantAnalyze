@@ -8,7 +8,7 @@ from .models import (
     StockInfoTable, StockPriceTable, FinancialDataTable,
     TradingSignalTable, TradingRecordTable, StrategyConfigTable, SystemLogTable
 )
-from ..data.models import StockInfo, StockPrice, FinancialData
+from data.models import StockInfo, StockPrice, FinancialData
 
 
 class BaseRepository:
